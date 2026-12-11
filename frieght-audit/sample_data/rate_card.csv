@@ -1,0 +1,6 @@
+route,vehicle_type,base_rate,free_days,storage_rate_per_day,surcharge_caps,contract_terms
+HCM-CT,TRUCK_5T,3500000,2,300000,TOLL:250000;FUEL:350000,Phụ phí phải có chứng từ. Miễn phí lưu bãi 2 ngày.
+HCM-CT,CONT_20,5200000,3,400000,TOLL:350000;FUEL:500000;LIFT:450000,Phụ phí phải có chứng từ. Miễn phí lưu bãi 3 ngày.
+HCM-CT,CONT_40,6800000,3,600000,TOLL:450000;FUEL:650000;LIFT:650000,Phụ phí phải có chứng từ. Miễn phí lưu bãi 3 ngày.
+CT-HCM,TRUCK_5T,3300000,2,300000,TOLL:250000;FUEL:350000,Phụ phí phải có chứng từ. Miễn phí lưu bãi 2 ngày.
+HCM-BD,CONT_20,2500000,3,400000,TOLL:150000;LIFT:450000,Phụ phí phải có chứng từ. Miễn phí lưu bãi 3 ngày.
